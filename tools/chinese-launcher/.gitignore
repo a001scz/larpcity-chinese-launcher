@@ -1,0 +1,36 @@
+# Build outputs
+artifacts/
+*.exe
+*.dll
+*.pdb
+*.zip
+
+# Visual Studio and local tooling
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Launcher runtime data and personal settings
+logs/
+updates/
+data/
+data-backups/
+update-backups/
+launcher-settings.ini
+options.ini
+controls.ini
+settings.ini
+game-dir.txt
+user.ps1
+user.env
+
+# Games, saves, caches, and accidental local files
+saves/
+storage/
+cache/
+*.sav
+*.bak
+*.tmp
+*.log
+release/
