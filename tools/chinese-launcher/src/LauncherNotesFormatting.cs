@@ -233,7 +233,7 @@ internal sealed partial class ChineseLauncher
         }
         expected++;
         int segmentStart = 0;
-        foreach (Match match in Regex.Matches(line, @"(?:(?<=[。；;!！?？])|\s)\s*(\d{1,2})[。.](?=\s*)"))
+        foreach (Match match in Regex.Matches(line, @"(?:(?<=[。；;!！?？])|\s)\s*(\d{1,2})[.。](?=\s*)"))
         {
             int number;
             if (!Int32.TryParse(match.Groups[1].Value, out number) || number != expected) continue;
